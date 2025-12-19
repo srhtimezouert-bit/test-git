@@ -1,2 +1,1 @@
-Hello GitHub
 # test-git
